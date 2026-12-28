@@ -1,0 +1,21 @@
+{
+  "name": "formroku-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:local": "wrangler d1 migrations apply formroku --local",
+    "db:remote": "wrangler d1 migrations apply formroku --remote"
+  },
+  "dependencies": {
+    "@polar-sh/sdk": "^0.42.5",
+    "bcryptjs": "^3.0.3",
+    "hono": "^5.0.6",
+    "xss": "^1.0.17"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

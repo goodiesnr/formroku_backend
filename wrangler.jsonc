@@ -1,0 +1,32 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "formroku-api",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "formroku",
+			"database_id": "b6fc7922-efb3-4d91-b51d-43e9a5095fdb",
+			"migrations_dir": "migrations"
+		},
+		{
+			"binding": "formroku",
+			"database_name": "formroku",
+			"database_id": "b6fc7922-efb3-4d91-b51d-43e9a5095fdb",
+			"remote": true
+		}
+	],
+	"vars": {
+		"ALLOWED_ORIGINS": "https://contactbin.vercel.app",
+		"RESEND_FROM_EMAIL": "onboarding@resend.dev",
+		"SUCCESS_URL": "https://example.com/success?checkout_id={CHECKOUT_ID}",
+		"POLAR_SERVER": "sandbox"
+	}
+}
