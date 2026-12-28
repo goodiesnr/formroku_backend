@@ -24,7 +24,7 @@
 		}
 	],
 	"vars": {
-		"ALLOWED_ORIGINS": "https://contactbin.vercel.app",
+		"ALLOWED_ORIGINS": "https://formroku-frontend.pages.dev",
 		"RESEND_FROM_EMAIL": "onboarding@resend.dev",
 		"SUCCESS_URL": "https://example.com/success?checkout_id={CHECKOUT_ID}",
 		"POLAR_SERVER": "sandbox"
